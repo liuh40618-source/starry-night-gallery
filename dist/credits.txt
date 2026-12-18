@@ -1,0 +1,10 @@
+Vincent van Gogh, The Starry Night (1889), public domain.
+https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+
+MediaPipe Gesture Recognizer, Google, Apache 2.0.
+https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
+Test fixture only: https://storage.googleapis.com/mediapipe-assets/fist.jpg
+Test fixture only: https://storage.googleapis.com/mediapipe-assets/right_hands.jpg
+
+Motion inspiration: B1, 流动的丝线, 俯仰观照 (code-animation-prompts).
+https://space.bilibili.com/3690990015613855/

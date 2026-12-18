@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#081534">
+  <title>星空——梵高 · 画中漫步</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="gallery">
+  <canvas id="sky" aria-label="星空——梵高 3D 展厅" tabindex="0"></canvas>
+  <div id="message" role="status" hidden></div>
+  <header>
+    <div class="title"><h1>星空<span>——梵高</span></h1><div id="location" class="inside"><span id="place">星光小径</span></div></div>
+    <canvas id="bearing" class="inside" width="660" height="100" aria-label="罗盘"></canvas>
+    <nav>
+      <button class="inside" id="back"></button><button class="inside" id="map"></button><button id="sound"></button><button class="inside" id="shot"></button><button id="full"></button>
+    </nav>
+  </header>
+  <footer>
+    <div class="outside" id="hallTools">
+      <section id="panel" hidden>
+        <div class="heading"><strong>光影设置</strong><button id="closePanel" aria-label="关闭设置"></button></div>
+        <label>摄像头手势<input type="checkbox" id="gestures" autocomplete="off"></label>
+        <label>视角远近<input type="range" min="0" max="100" value="25" id="zoom"></label>
+        <label>流动速度<input type="range" min=".25" max="2.5" step=".05" value="1" id="speed"></label>
+        <label>星光亮度<input type="range" min=".1" max="2.5" step=".05" value="1" id="light"></label>
+      </section>
+      <div class="dock">
+        <button id="tour"></button><span class="rule"></span>
+        <button id="reset"></button><button id="play"></button><button id="hallShot"></button>
+        <button id="settings" aria-controls="panel" aria-expanded="false"></button>
+      </div>
+    </div>
+    <div class="inside" id="stick" aria-label="方向摇杆"><span></span></div>
+    <div class="inside" id="movement"><button id="walk"></button><button id="fly"></button></div>
+  </footer>
+  <dialog id="atlas">
+    <div class="heading"><h2>星空<span>——梵高</span></h2><button id="close"></button></div>
+    <div id="chart"><canvas width="840" height="840" id="paper"></canvas></div>
+  </dialog>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
